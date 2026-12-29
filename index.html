@@ -47,7 +47,7 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);margin:0;letter-spacing:-.02em}
 .cell{background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px 18px}
 .cell .k{color:var(--muted);font-size:.88rem;font-weight:800;letter-spacing:.06em}
 .cell .v{font-weight:800;margin-top:4px}
-.up{color:var(--green);font-size:1.35rem}
+.up{color:var(--green);font-size:1.35rem} .record+.record{margin-top:16px}.pill.pending{background:rgba(251,191,36,.14);border-color:rgba(251,191,36,.45);color:#fcd34d}.down{color:#f87171}.pending-v{color:#fcd34d;font-size:1.2rem}.cell.wide{grid-column:1/-1}.btn.disabled{opacity:.65;cursor:default}
 .meter{height:8px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:10px}
 .meter i{display:block;height:100%;width:60%;border-radius:999px;background:linear-gradient(90deg,#60a5fa,#a78bfa)}
 .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
@@ -81,12 +81,12 @@ footer strong{color:#dbe7ff}
 </header>
 <div class="stats reveal">
 <div class="stat"><div class="label">累計命中率</div><div class="value">1/1</div><div class="sub">100%</div></div>
-<div class="stat"><div class="label">樣本</div><div class="value">1 日</div><div class="sub">持續累積中</div></div>
+<div class="stat"><div class="label">樣本</div><div class="value" style="font-size:1.55rem;padding-top:8px">已判定 1 日</div><div class="sub">今日待判定</div></div>
 <div class="stat"><div class="label">紀錄原則</div><div class="value" style="font-size:1.55rem;padding-top:8px">不刪帖 · 不改口</div><div class="sub">對錯全公開</div></div>
 </div>
 <section>
 <div class="sec-head"><div><h2>🎯 預判紀錄</h2><p>盤前先講，盤後對數——每一日都留低證據。</p></div></div>
-<article class="record reveal">
+<article class="record reveal"> <div class="rec-top"><span class="date">2026-12-29</span><span class="pill pending">⏳ 待判定</span></div> <div class="grid"> <div class="cell"><div class="k">預判</div><div class="v down">SOXL 大概率跌破 $38 並持續走弱</div></div> <div class="cell"><div class="k">信心</div><div class="v">6/10</div><div class="meter"><i></i></div></div> <div class="cell"><div class="k">實際</div><div class="v pending-v">待判定</div></div> <div class="cell wide"><div class="k">失效條件</div><div class="v">開市30分鐘守穩38.05並收復38.50</div></div> </div> <div class="links"> <a class="btn primary" href="https://x.com/chanho2X/status/2137910977731662109" target="_blank" rel="noopener">📌 盤前預判帖 ↗</a> <span class="btn disabled" aria-disabled="true">🔍 盤後復盤帖：待回填</span> </div> </article> <article class="record reveal">
 <div class="rec-top"><span class="date">2026-12-28</span><span class="pill">✅ 命中</span></div>
 <div class="grid">
 <div class="cell"><div class="k">預判</div><div class="v">SOXL 低開收窄跌幅<br>SOXS 沖高回落</div></div>
